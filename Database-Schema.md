@@ -10,7 +10,7 @@
 | id             | integer      | pk, not null     |
 | username       | varchar(30)  | unique, not null |
 | email          | varchar(256) | unique, not null |
-| phone number   | integer      | unique, not null |
+| phone number   | bigint       | unique, not null |
 | hashedPassword | binary int   | not null         |
 
 ***
