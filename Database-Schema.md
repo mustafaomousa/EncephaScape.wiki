@@ -21,7 +21,7 @@
 | Column Name | Data Type   | Details          |
 |-------------|-------------|------------------|
 | id          | integer     | pk, not null     |
-| category    | varchar(20) | unique, not null |
+| name        | varchar(20) | unique, not null |
 
 
 ***
