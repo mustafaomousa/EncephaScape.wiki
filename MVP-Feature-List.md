@@ -2,16 +2,16 @@
 
 ## 1. Home Page
 * Allows users to browse through the top 10 'Stacks' available. 
-* Allows users to search through 'Stacks' via the search bar.
+* Allows users to search through 'Stacks' via the search bar on the 'Stacks' page.
 
 ## 2. Search
 * Allows users to search through 'Stacks'.
-* Allows users to filter through 'Stacks' based off 'Categories'.
-* Allows users to change the amount of stacks displayed per search.
+* Allows users to browse through 'Stacks' based off 'Categories'.
 
 
 ## 3. Stacks
 * Allows users to create and delete 'Stacks'.
+* Allows users to edit stack name.
 * Allows the owner of a 'Stack' to create a new 'Card' within the stack.
 
 
